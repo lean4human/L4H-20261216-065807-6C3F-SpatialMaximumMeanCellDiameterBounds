@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065807-6C3F-SpatialMaximumMeanCellDiameterBounds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a4cadadba04157a9560356e22445e1160da9f42351d77d62a6b6be5808ce8aa1",
+      "source": {
+        "revision": "05535bc198d753c3a2be38a587a82ecd7b46c133",
+        "path": "README.md",
+        "sha256": "cd143f4a33e33748048f91df350e33573d4873d48df66dc1a8cc3cc62812d880",
+        "authors": [
+          "Antoine Deza",
+          "Feng Xie"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, three-dimensional bounds",
+        "prior_credit": "Antoine Deza and Feng Xie give the bounds in Proposition 6 of Hyperplane Arrangements with Large Average Diameter. The proof reference identifies a correction to the tetrahedron count."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge5$ let $P=(n-1)(n-2)(n-3)$. Then $3-6/(n-1)+6(\\lfloor n/2\\rfloor-2)/P\\le\\Delta(3,n)\\le 3+4(2n^2-16n+21)/(3P)$.",
+          "title": "Bounds on the largest mean diameter for plane arrangements in three dimensions",
+          "value": "The two bounds squeeze the largest mean to three as the number of planes grows."
+        },
+        "zh": {
+          "statement": "设 $n\\ge5$，记 $P=(n-1)(n-2)(n-3)$。则 $3-6/(n-1)+6(\\lfloor n/2\\rfloor-2)/P\\le\\Delta(3,n)\\le 3+4(2n^2-16n+21)/(3P)$。",
+          "title": "三维平面排列的最大平均直径上下界",
+          "value": "随平面数增长，这两个界将最大平均值夹逼至三。"
+        }
+      }
+    }
+  }
 }
