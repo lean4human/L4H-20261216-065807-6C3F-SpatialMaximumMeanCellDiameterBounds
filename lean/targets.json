@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a4cadadba04157a9560356e22445e1160da9f42351d77d62a6b6be5808ce8aa1",
-      "source": {
-        "revision": "05535bc198d753c3a2be38a587a82ecd7b46c133",
-        "path": "README.md",
-        "sha256": "cd143f4a33e33748048f91df350e33573d4873d48df66dc1a8cc3cc62812d880",
-        "authors": [
-          "Antoine Deza",
-          "Feng Xie"
-        ],
-        "locator": "Open Problem Garden, node 605, Discussion, three-dimensional bounds",
-        "prior_credit": "Antoine Deza and Feng Xie give the bounds in Proposition 6 of Hyperplane Arrangements with Large Average Diameter. The proof reference identifies a correction to the tetrahedron count."
-      },
       "reading": {
         "en": {
           "statement": "For $n\\ge5$ let $P=(n-1)(n-2)(n-3)$. Then $3-6/(n-1)+6(\\lfloor n/2\\rfloor-2)/P\\le\\Delta(3,n)\\le 3+4(2n^2-16n+21)/(3P)$.",
@@ -36,7 +23,44 @@
           "title": "三维平面排列的最大平均直径上下界",
           "value": "随平面数增长，这两个界将最大平均值夹逼至三。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At five planes the numerator in the upper correction is negative. The formula uses real subtraction to preserve this.",
+        "correspondence": {
+          "conclusion": "For $n\\ge5$ let $P=(n-1)(n-2)(n-3)$. Then $3-6/(n-1)+6(\\lfloor n/2\\rfloor-2)/P\\le\\Delta(3,n)\\le 3+4(2n^2-16n+21)/(3P)$.",
+          "correspondence": "The floor is natural division by two. All remaining arithmetic takes place in the reals. Both inequalities use the same attained maximum.",
+          "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness. In a convex set a nonextreme point is the midpoint of a shorter nondegenerate segment. Two distinct extreme points are adjacent when an exposed face equals their segment. The zero functional admits the whole interval in dimension one. A bounded full-dimensional polytope has a finite connected edge graph, so the least natural path bound exists. The number of bounded cells is positive by the binomial count.",
+          "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement. Cell diameter counts edges on a shortest path, maximized over pairs of vertices. Give all bounded cells equal weight. Maximize over all such arrangements with the given plane count and dimension.",
+          "reviewer": "site-review-sSpHC0JVVKbRBCAQaa4Yslc2xyuRPJWvoAI-vmA1b1s",
+          "scope": "At five planes the numerator in the upper correction is negative. The formula uses real subtraction to preserve this.",
+          "source_statement": "For $n\\ge5$ let $P=(n-1)(n-2)(n-3)$. Then $3-6/(n-1)+6(\\lfloor n/2\\rfloor-2)/P\\le\\Delta(3,n)\\le 3+4(2n^2-16n+21)/(3P)$."
+        },
+        "dependencies": "Real linear maps, sign vectors and finite sets. The cell graphs are finite and connected. A vertex is determined by d active planes, so the possible diameters and hence the possible means at fixed d and n form a finite set. In Proposition 6 each tetrahedron loses two thirds when eight thirds is rounded down to two. The proof needs this full loss on at least the number of planes minus three tetrahedra.",
+        "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+        "evidence": {
+          "audit_sha256": "f085bc58032b050bfa8fe509078ed7d8f478a3329d5f57e9f813b2f242552f7a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "80d74986e99bb6f2593de2d3b25aa372252a10e795e530f5ee16b86987318310"
+        },
+        "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+        "preparer": "site-publication-05535bc198d753c3a2be38a587a82ecd7b46c133",
+        "reviewer": "site-review-sSpHC0JVVKbRBCAQaa4Yslc2xyuRPJWvoAI-vmA1b1s",
+        "source_sha256": "cd143f4a33e33748048f91df350e33573d4873d48df66dc1a8cc3cc62812d880",
+        "target_digest": "a4cadadba04157a9560356e22445e1160da9f42351d77d62a6b6be5808ce8aa1"
+      },
+      "source": {
+        "authors": [
+          "Antoine Deza",
+          "Feng Xie"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, three-dimensional bounds",
+        "path": "README.md",
+        "prior_credit": "Antoine Deza and Feng Xie give the bounds in Proposition 6 of Hyperplane Arrangements with Large Average Diameter. The proof reference identifies a correction to the tetrahedron count.",
+        "revision": "05535bc198d753c3a2be38a587a82ecd7b46c133",
+        "sha256": "cd143f4a33e33748048f91df350e33573d4873d48df66dc1a8cc3cc62812d880"
+      },
+      "state": "ready",
+      "target_digest": "a4cadadba04157a9560356e22445e1160da9f42351d77d62a6b6be5808ce8aa1"
     }
   }
 }
