@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Five planes give lower and upper values of three halves and five halves.",
+      "clause": "size",
+      "conclusion": "Substituting the external facet bound produces the stated upper numerator. The citation identifies this correction.",
+      "definitions": "Five planes are admitted as specified by the Garden entry.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Five planes with Vandermonde normals and cubic offsets are simple.",
+      "quantifiers": "Each size from five onward has a common witness for both bounds.",
+      "scope_and_credit": "Antoine Deza and Feng Xie give the bounds in Proposition 6 of Hyperplane Arrangements with Large Average Diameter. The proof reference identifies a correction to the tetrahedron count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Five planes give lower and upper values of three halves and five halves.",
+      "clause": "floor",
+      "conclusion": "Substituting the external facet bound produces the stated upper numerator. The citation identifies this correction.",
+      "definitions": "Natural division rounds down before the real subtraction of two.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Five planes with Vandermonde normals and cubic offsets are simple.",
+      "quantifiers": "Each size from five onward has a common witness for both bounds.",
+      "scope_and_credit": "Antoine Deza and Feng Xie give the bounds in Proposition 6 of Hyperplane Arrangements with Large Average Diameter. The proof reference identifies a correction to the tetrahedron count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Five planes give lower and upper values of three halves and five halves.",
+      "clause": "middle",
+      "conclusion": "Substituting the external facet bound produces the stated upper numerator. The citation identifies this correction.",
+      "definitions": "The same attained maximum lies between both displayed bounds.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Five planes with Vandermonde normals and cubic offsets are simple.",
+      "quantifiers": "Each size from five onward has a common witness for both bounds.",
+      "scope_and_credit": "Antoine Deza and Feng Xie give the bounds in Proposition 6 of Hyperplane Arrangements with Large Average Diameter. The proof reference identifies a correction to the tetrahedron count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Five planes give lower and upper values of three halves and five halves.",
+      "clause": "upper",
+      "conclusion": "Substituting the external facet bound produces the stated upper numerator. The citation identifies this correction.",
+      "definitions": "The signed quadratic has coefficients two, negative sixteen and twenty one.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Five planes with Vandermonde normals and cubic offsets are simple.",
+      "quantifiers": "Each size from five onward has a common witness for both bounds.",
+      "scope_and_credit": "Antoine Deza and Feng Xie give the bounds in Proposition 6 of Hyperplane Arrangements with Large Average Diameter. The proof reference identifies a correction to the tetrahedron count.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "80d74986e99bb6f2593de2d3b25aa372252a10e795e530f5ee16b86987318310",
+  "repository": "lean4human/L4H-20261216-065807-6C3F-SpatialMaximumMeanCellDiameterBounds",
+  "reviewer_operation": "site-review-sSpHC0JVVKbRBCAQaa4Yslc2xyuRPJWvoAI-vmA1b1s",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Deza and Xie Propositions 4 and 6 give the two bounds. A tetrahedron has four facets and diameter one. Its unrounded estimate is five thirds so the correction is two thirds for each of at least n minus three tetrahedra. Substituting the external facet bound produces the stated upper numerator. The citation identifies this correction.",
+  "source_digest": "cd143f4a33e33748048f91df350e33573d4873d48df66dc1a8cc3cc62812d880",
+  "target_id": "proposition"
+}
